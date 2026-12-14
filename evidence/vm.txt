@@ -1,0 +1,70 @@
+Mon Dec 14 12:04:24 UTC 2026
++----------------------+----------+---------------+---------+-----------------+-------------+
+|          ID          |   NAME   |    ZONE ID    | STATUS  |   EXTERNAL IP   | INTERNAL IP |
++----------------------+----------+---------------+---------+-----------------+-------------+
+| bg0jk8r0s1qj5qnee68j | hw4-jump | ru-central1-e | RUNNING | 217.198.170.246 | 10.42.0.10  |
+| fhmqfg9ot2n8hde4pse0 | hw4-web1 | ru-central1-a | RUNNING |                 | 10.42.1.11  |
+| fv4g003c2s4srdqt3dbm | hw4-web2 | ru-central1-d | RUNNING |                 | 10.42.2.12  |
++----------------------+----------+---------------+---------+-----------------+-------------+
+
+{
+  "id": "bg0jk8r0s1qj5qnee68j",
+  "name": "hw4-jump",
+  "zone_id": "ru-central1-e",
+  "status": "RUNNING",
+  "network_interfaces": [
+    {
+      "index": "0",
+      "mac_address": "d0:0d:13:a2:36:0e",
+      "subnet_id": "ajc45ofcksnobfdbb9um",
+      "primary_v4_address": {
+        "address": "10.42.0.10",
+        "one_to_one_nat": {
+          "address": "217.198.170.246",
+          "ip_version": "IPV4"
+        }
+      },
+      "security_group_ids": [
+        "enptd84ve520bu2e6tng"
+      ]
+    }
+  ]
+}
+{
+  "id": "fhmqfg9ot2n8hde4pse0",
+  "name": "hw4-web1",
+  "zone_id": "ru-central1-a",
+  "status": "RUNNING",
+  "network_interfaces": [
+    {
+      "index": "0",
+      "mac_address": "d0:0d:1a:7c:13:8e",
+      "subnet_id": "e9bvkco0muc63vhcbhbf",
+      "primary_v4_address": {
+        "address": "10.42.1.11"
+      },
+      "security_group_ids": [
+        "enpnh5a00m11t3u91d3a"
+      ]
+    }
+  ]
+}
+{
+  "id": "fv4g003c2s4srdqt3dbm",
+  "name": "hw4-web2",
+  "zone_id": "ru-central1-d",
+  "status": "RUNNING",
+  "network_interfaces": [
+    {
+      "index": "0",
+      "mac_address": "d0:0d:10:00:06:c1",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf",
+      "primary_v4_address": {
+        "address": "10.42.2.12"
+      },
+      "security_group_ids": [
+        "enpnh5a00m11t3u91d3a"
+      ]
+    }
+  ]
+}

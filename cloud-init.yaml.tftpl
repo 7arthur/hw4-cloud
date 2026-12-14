@@ -1,0 +1,41 @@
+#cloud-config
+users:
+  - name: student
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    ssh_authorized_keys:
+      - ${jsonencode(key)}
+%{ if web }
+%{ if probe_key != "" }
+      - ${jsonencode(probe_key)}
+%{ endif }
+write_files:
+  - path: /srv/demo/index.html
+    content: |
+      Hello from ${host}
+  - path: /etc/systemd/system/demo.service
+    content: |
+      [Unit]
+      Description=HW4 HTTP
+      After=network.target
+      [Service]
+      User=nobody
+      WorkingDirectory=/srv/demo
+      ExecStart=/usr/bin/python3 -m http.server 8080
+      Restart=on-failure
+      [Install]
+      WantedBy=multi-user.target
+runcmd:
+  - systemctl daemon-reload
+  - systemctl enable --now demo
+%{ endif }
+%{ if !web && probe_alb != "" }
+write_files:
+  - path: /root/probe.sh
+    permissions: '0700'
+    encoding: b64
+    content: ${script}
+runcmd:
+  - [systemctl, start, ssh]
+  - [systemd-run, --unit=hw4-probe, /bin/bash, /root/probe.sh, ${jsonencode(probe_alb)}]
+%{ endif }

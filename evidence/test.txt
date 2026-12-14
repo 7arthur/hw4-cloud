@@ -1,0 +1,88 @@
+HW4_BEGIN
+Mon Dec 14 14:04:35 UTC 2026
+hw4-jump
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.42.0.10/24 metric 100 fe80::d20d:13ff:fea2:360e/64 
+ssh student@10.42.1.11 'hostname && ip -brief address && systemctl is-active demo'
+hw4-web1
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.42.1.11/24 metric 100 fe80::d20d:1aff:fe7c:138e/64 
+active
+ssh student@10.42.2.12 'hostname && ip -brief address && systemctl is-active demo'
+hw4-web2
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.42.2.12/24 metric 100 fe80::d20d:10ff:fe00:6c1/64 
+active
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.12/http/client.py", line 1365, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1411, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1360, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1120, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1064, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1030, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error timed out>
+1 GET http://62.84.117.214/ 
+2 GET http://62.84.117.214/ Hello from hw4-web1
+3 GET http://62.84.117.214/ Hello from hw4-web2
+Mon Dec 14 14:04:49 UTC 2026
+ssh student@10.42.1.11 sudo systemctl stop demo
+ActiveState=inactive
+Mon Dec 14 14:05:34 UTC 2026
+1 GET http://62.84.117.214/ Hello from hw4-web2
+2 GET http://62.84.117.214/ Hello from hw4-web2
+3 GET http://62.84.117.214/ Hello from hw4-web2
+4 GET http://62.84.117.214/ Hello from hw4-web2
+5 GET http://62.84.117.214/ Hello from hw4-web2
+6 GET http://62.84.117.214/ Hello from hw4-web2
+7 GET http://62.84.117.214/ Hello from hw4-web2
+8 GET http://62.84.117.214/ Hello from hw4-web2
+9 GET http://62.84.117.214/ Hello from hw4-web2
+10 GET http://62.84.117.214/ Hello from hw4-web2
+11 GET http://62.84.117.214/ Hello from hw4-web2
+12 GET http://62.84.117.214/ Hello from hw4-web2
+ssh student@10.42.1.11 sudo systemctl start demo
+1 GET http://62.84.117.214/ Hello from hw4-web2
+2 GET http://62.84.117.214/ Hello from hw4-web2
+3 GET http://62.84.117.214/ Hello from hw4-web1
+10.42.1.11 22 SSH OK
+10.42.1.11 8080 timeout
+10.42.2.12 22 SSH OK
+10.42.2.12 8080 timeout
+Mon Dec 14 14:06:18 UTC 2026
+HW4_END

@@ -1,0 +1,134 @@
+Mon Dec 14 12:04:21 UTC 2026
+id: enpacjchl2une7cm3tn5
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:54Z"
+name: hw4-net
+default_security_group_id: enpnsve2olpd4560i41n
+
+id: ajc45ofcksnobfdbb9um
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:56Z"
+name: hw4-sub-jump
+network_id: enpacjchl2une7cm3tn5
+zone_id: ru-central1-e
+v4_cidr_blocks:
+  - 10.42.0.0/24
+
+id: e9bvkco0muc63vhcbhbf
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:56Z"
+name: hw4-sub-web1
+network_id: enpacjchl2une7cm3tn5
+zone_id: ru-central1-a
+v4_cidr_blocks:
+  - 10.42.1.0/24
+
+id: fl8p9vp0nvu87o8k1snf
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:56Z"
+name: hw4-sub-web2
+network_id: enpacjchl2une7cm3tn5
+zone_id: ru-central1-d
+v4_cidr_blocks:
+  - 10.42.2.0/24
+
+id: enptd84ve520bu2e6tng
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:59Z"
+name: hw4-jump
+network_id: enpacjchl2une7cm3tn5
+status: ACTIVE
+rules:
+  - id: enpiuj2bqe9dujlsrq9q
+    direction: EGRESS
+    ports:
+      to_port: "65535"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 10.42.0.0/22
+  - id: enp61jc8lld2erc0ndvo
+    direction: EGRESS
+    ports:
+      from_port: "80"
+      to_port: "80"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 62.84.117.214/32
+  - id: enp21i8q9svrkamlvgig
+    direction: INGRESS
+    ports:
+      from_port: "22"
+      to_port: "22"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - <admin_ip>/32
+
+id: enpnh5a00m11t3u91d3a
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:49:00Z"
+name: hw4-web
+network_id: enpacjchl2une7cm3tn5
+status: ACTIVE
+rules:
+  - id: enpsfp676tduff51v6lo
+    direction: INGRESS
+    ports:
+      from_port: "22"
+      to_port: "22"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enptd84ve520bu2e6tng
+  - id: enpot1sgdcjhu0ine5qm
+    direction: INGRESS
+    ports:
+      from_port: "8080"
+      to_port: "8080"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enp34mq236f5k2bqasio
+
+id: enp34mq236f5k2bqasio
+folder_id: b1g6fs2eqlmjfq4hu836
+created_at: "2026-12-14T13:48:57Z"
+name: hw4-lb
+network_id: enpacjchl2une7cm3tn5
+status: ACTIVE
+rules:
+  - id: enp1lnnk8q41nmhh1ual
+    direction: EGRESS
+    protocol_name: ANY
+    protocol_number: "-1"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 0.0.0.0/0
+  - id: enp1hrom17jotfbjv2ov
+    direction: INGRESS
+    ports:
+      from_port: "80"
+      to_port: "80"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - <admin_ip>/32
+        - 217.198.170.246/32
+  - id: enpv0jnainqndr15jd3g
+    direction: INGRESS
+    protocol_name: ANY
+    protocol_number: "-1"
+    predefined_target: self_security_group
+  - id: enpi5lekoinf3ftduv2j
+    direction: INGRESS
+    ports:
+      from_port: "30080"
+      to_port: "30080"
+    protocol_name: TCP
+    protocol_number: "6"
+    predefined_target: loadbalancer_healthchecks
+

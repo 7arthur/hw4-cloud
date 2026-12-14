@@ -1,0 +1,23 @@
+Destroy complete! Resources: 15 destroyed.
+Mon Dec 14 12:09:47 UTC 2026
+terraform state list
+yc compute instance list
+total 0 hw4 []
+yc compute disk list
+total 0 hw4 []
+yc alb load-balancer list
+total 0 hw4 []
+yc alb target-group list
+total 0 hw4 []
+yc alb backend-group list
+total 0 hw4 []
+yc alb http-router list
+total 0 hw4 []
+yc vpc address list
+total 0 hw4 []
+yc vpc network list
+total 1 hw4 []
+yc vpc subnet list
+total 4 hw4 []
+yc vpc security-group list
+total 1 hw4 []

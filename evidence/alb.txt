@@ -1,0 +1,55 @@
+Mon Dec 14 12:04:26 UTC 2026
+id: ds7qb7r6utfmefkpkseh
+name: hw4-alb
+folder_id: b1g6fs2eqlmjfq4hu836
+status: ACTIVE
+listeners:
+  - name: hw4-listener
+    endpoints:
+      - addresses:
+          - external_ipv4_address:
+              address: 62.84.117.214
+        ports:
+          - "80"
+    http:
+      handler:
+        http_router_id: ds7rnmsuco4jaf5hn9ah
+allocation_policy:
+  locations:
+    - zone_id: ru-central1-a
+      subnet_id: e9bvkco0muc63vhcbhbf
+network_id: enpacjchl2une7cm3tn5
+security_group_ids:
+  - enp34mq236f5k2bqasio
+created_at: "2026-12-14T13:49:56.780757727Z"
+
+id: ds7ju4f7l52pfu7k5ojc
+name: hw4-backends
+folder_id: b1g6fs2eqlmjfq4hu836
+http:
+  backends:
+    - name: hw4-http
+      backend_weight: "1"
+      port: "8080"
+      target_groups:
+        target_group_ids:
+          - ds7nei1urmbb0dpc48fj
+      healthchecks:
+        - timeout: 2s
+          interval: 5s
+          healthy_threshold: "2"
+          unhealthy_threshold: "2"
+          http:
+            path: /
+created_at: "2026-12-14T13:49:52.946045800Z"
+
+id: ds7nei1urmbb0dpc48fj
+name: hw4-targets
+folder_id: b1g6fs2eqlmjfq4hu836
+targets:
+  - ip_address: 10.42.1.11
+    subnet_id: e9bvkco0muc63vhcbhbf
+  - ip_address: 10.42.2.12
+    subnet_id: fl8p9vp0nvu87o8k1snf
+created_at: "2026-12-14T13:49:51.650064172Z"
+

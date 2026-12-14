@@ -1,0 +1,559 @@
+Mon Dec 14 12:04:30 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "PARTIALLY_HEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:04:36 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "PARTIALLY_HEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:04:42 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:04:48 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:04:55 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "PARTIALLY_HEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:01 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:07 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:13 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:20 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:26 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:32 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:38 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:45 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:51 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:05:57 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "PARTIALLY_HEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:06:03 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
+Mon Dec 14 12:06:09 UTC 2026
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.1.11",
+      "subnet_id": "e9bvkco0muc63vhcbhbf"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.2.12",
+      "subnet_id": "fl8p9vp0nvu87o8k1snf"
+    }
+  }
+]
+
